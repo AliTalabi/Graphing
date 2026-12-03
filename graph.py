@@ -1,6 +1,4 @@
 import turtle
-import math
-import random
 
 t1 = turtle.Turtle()
 wn = turtle.Screen()
